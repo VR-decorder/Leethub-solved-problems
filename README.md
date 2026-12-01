@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Greedy
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Minimax
@@ -541,4 +545,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1357-apply-discount-every-n-orders) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VR-decorder/Leethub-solved-problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
